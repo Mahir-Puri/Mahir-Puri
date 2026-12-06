@@ -207,8 +207,8 @@ def build_panel(stats):
     lines.append(leader("Uptime", stats["uptime"]))
     lines.append(leader("Host", "University of Victoria, BSEng '28"))
     lines.append(leader("Kernel", "Software Engineer (Co-op Build)"))
-    lines.append(leader("Last.Deploy", "RBC Global Security, Winter 2026"))
-    lines.append(leader("Next.Deploy", "RBC Real-Time Payments, Fall 2026"))
+    lines.append(leader("Current.Role", "Royal Bank of Canada (RBC) · Real-Time Payments"))
+    lines.append(leader("Previous.Role", "RBC Global Security, Winter 2026"))
     lines.append([(".", C["dots"])])
     lines.append(leader("Languages.Programming", "Java, Python, TS, C++, Ruby"))
     lines.append(leader("Languages.Markup", "SQL, HTML, CSS, YAML, LaTeX"))
@@ -221,7 +221,7 @@ def build_panel(stats):
 
     lines.append(rule("Contact"))
     lines.append(leader("Email", "mahirpuri.17@gmail.com"))
-    lines.append(leader("Portfolio", "mahir-portfolio-three.vercel.app"))
+    lines.append(leader("Portfolio", "mahirpuri.com"))
     lines.append(leader("LinkedIn", "in/mahir-puri"))
     lines.append([("", C["dots"])])
 
