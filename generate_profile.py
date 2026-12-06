@@ -207,7 +207,7 @@ def build_panel(stats):
     lines.append(leader("Uptime", stats["uptime"]))
     lines.append(leader("Host", "University of Victoria, BSEng '28"))
     lines.append(leader("Kernel", "Software Engineer (Co-op Build)"))
-    lines.append(leader("Current.Role", "RBC · Real-Time Payments"))
+    lines.append(leader("Current.Role", "RBC, Real-Time Payments, Fall 2026"))
     lines.append(leader("Previous.Role", "RBC Global Security, Winter 2026"))
     lines.append([(".", C["dots"])])
     lines.append(leader("Languages.Programming", "Java, Python, TS, C++, Ruby"))
